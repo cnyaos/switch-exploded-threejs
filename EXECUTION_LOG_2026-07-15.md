@@ -586,4 +586,5 @@ Vite 唯一构建提示是主 JS chunk 超过默认 500 KB 警戒线。它不是
 - 对拟发布文件做凭据与大文件扫描，没有发现密钥或超过 GitHub 100 MB 限制的文件；
 - 将本机绝对路径改成仓库相对路径或占位符，避免公开本机用户名和目录结构；
 - 第一次 `git commit` 因机器未配置作者身份而被 Git 拒绝；随后仅在本仓库配置当前 GitHub 账号的 noreply 身份，没有修改全局 Git 设置；
+- 首次 Pages 工作流由初始 push 立即触发，当时 Pages API 尚未完成启用，因此在 `configure-pages` 阶段返回 `Not Found`；启用 `build_type=workflow` 后重跑，第 2 次执行成功，记录见 [GitHub Actions run 29379129044](https://github.com/cnyaos/switch-exploded-threejs/actions/runs/29379129044)；
 - 再次执行干净依赖安装与生产构建，构建通过；GitHub Pages 工作流和公网体验页也在发布后复核。
