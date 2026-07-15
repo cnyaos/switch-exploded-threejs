@@ -1,0 +1,20 @@
+[
+  {
+    "id": "rail-attachment",
+    "score": 0.88,
+    "visible": true,
+    "notes": "左右控制器与主机均拥有独立滑轨、金属条、限位块及稳定父节点，分解后关系清晰。"
+  },
+  {
+    "id": "console-layering",
+    "score": 0.86,
+    "visible": true,
+    "notes": "后壳、前框、玻璃与有效显示区形成可辨识的四层结构。"
+  },
+  {
+    "id": "joycon-control-systems",
+    "score": 0.84,
+    "visible": true,
+    "notes": "摇杆、方向键、ABXY、系统键与肩键位置符合两侧控制器的参考布局。"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "joycon-control-systems",
+    "score": 0.87,
+    "visible": true,
+    "notes": "前视证据可读按钮字形、方向符号、摇杆同心握持环、Home/Capture 细节与实体加减键。"
+  },
+  {
+    "id": "material-response",
+    "score": 0.84,
+    "visible": true,
+    "notes": "青色与红色塑料保持饱和，橡胶按键更哑，轨道为金属高光，屏幕为低粗糙度深色玻璃，响应彼此分离。"
+  },
+  {
+    "id": "rear-detail-system",
+    "score": 0.79,
+    "visible": true,
+    "notes": "后视证据包含窄支架、双组散热孔、四角螺钉、中央品牌字样、法规文字、控制器背标和轨道侧键。"
+  }
+]

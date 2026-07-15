@@ -1,0 +1,18 @@
+{
+  "capturedAt": "2026-07-15T07:38:20+08:00",
+  "viewport": "1280x720",
+  "devicePixelRatio": 1,
+  "meshes": 83,
+  "triangles": 60240,
+  "drawCalls": 85,
+  "measuredFrames": 120,
+  "elapsedMs": 1000,
+  "measuredFps": 120.02,
+  "targetFps": 60,
+  "lodStrategy": "Single quality-first LOD; geometry budget is below the threshold for this single-product scene.",
+  "repetitionStrategy": "Vent slots and screw details use shared materials and low-segment rounded geometry; high-segment curves are reserved for sticks and silhouette-critical shells.",
+  "pixelRatioCap": 1.75,
+  "mobileViewportChecked": "390x844",
+  "consoleErrors": 0,
+  "consoleWarnings": 0
+}

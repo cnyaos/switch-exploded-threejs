@@ -1,0 +1,14 @@
+[
+  {
+    "id": "console-layering",
+    "score": 0.86,
+    "visible": true,
+    "notes": "暗色前框、清漆玻璃和后壳在同一高光下仍保持不同的粗糙度与层次。"
+  },
+  {
+    "id": "material-response",
+    "score": 0.84,
+    "visible": true,
+    "notes": "青/红细颗粒塑料、黑色橡胶、暗色壳体、镜面玻璃和滑轨金属具有可辨识的 PBR 响应。"
+  }
+]

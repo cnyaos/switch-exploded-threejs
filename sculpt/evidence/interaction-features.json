@@ -1,0 +1,14 @@
+[
+  {
+    "id": "three-part-silhouette",
+    "score": 0.89,
+    "visible": true,
+    "notes": "装配与分解按钮稳定切换恰好三个主要部件，终态完整落入自适应相机画幅。"
+  },
+  {
+    "id": "rail-attachment",
+    "score": 0.88,
+    "visible": true,
+    "notes": "动画先沿导轨方向上提解锁，再向两侧展示，装回时反向执行且无漂浮接点。"
+  }
+]

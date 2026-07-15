@@ -1,0 +1,132 @@
+{
+  "targetName": "Nintendo Switch Three-Part Assembly",
+  "sourceImage": "references/微信图片_20260715061031_38_380.jpg",
+  "preSpecAssessment": {
+    "objectClass": {
+      "primaryType": "hard-surface articulated consumer-electronics assembly",
+      "formLanguage": ["hard-surface", "mechanical", "rounded industrial design"],
+      "structureKind": ["three-part detachable assembly", "layered shell", "repeated control modules"],
+      "motionPotential": ["whole-object transform", "two detachable sliding controllers", "rear kickstand hinge"],
+      "materialFamilies": ["matte colored plastic", "black ABS plastic", "glass-like display", "dark metal rail"],
+      "notes": "Eleven high-resolution views show assembled and exploded states, both Joy-Con fronts/backs/rails, and the console front/back. The target is suitable for a procedural real-time reconstruction."
+    },
+    "complexity": {
+      "tier": "complex",
+      "scores": {
+        "silhouetteComplexity": 2,
+        "componentCount": 3,
+        "hierarchyDepth": 2,
+        "repetitionDensity": 2,
+        "materialLayerCount": 3,
+        "localDetailDensity": 3,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 3
+      },
+      "estimatedCounts": {
+        "macroComponents": 4,
+        "mesoComponents": 15,
+        "microFeatureGroups": 9,
+        "materialLayers": 6,
+        "repetitionSystems": 4
+      },
+      "reasoning": [
+        "The identity depends on three detachable macro parts and accurate attachment rails.",
+        "The front control layouts contain repeated but asymmetric buttons, sticks, and symbols.",
+        "The rear console includes kickstand, vents, branding, screws, and edge ports visible in supplied views.",
+        "Multiple material responses must remain distinct under neutral and grazing light."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "complex",
+      "minimumComponentLevels": ["macro", "meso", "micro"],
+      "needsRepetitionSystems": true,
+      "needsMaterialLocalOverrides": true,
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "A shallow three-box model would miss the recognizable controller layouts, rail attachments, bezel/screen layering, rear kickstand, and exploded-state mechanics."
+    },
+    "unknownsToResolveBeforeImplementation": [
+      "Exact internal rail tooth geometry is partially hidden; model the visible rail channel and use a simplified sliding socket.",
+      "Small regulatory rear text will be represented as a procedural decal block rather than manufacturing-accurate typography.",
+      "Use official published outer dimensions as scale anchors; photographs remain the authority for local color and wear."
+    ],
+    "sourceImage": "references/微信图片_20260715061031_38_380.jpg"
+  },
+  "qualityContract": {
+    "qualityBar": "complex",
+    "definitionOfDone": [
+      "The assembled silhouette matches the 239 × 102 mm device proportion and the exploded state clearly separates exactly three primary parts.",
+      "Left cyan and right red controllers retain their asymmetric analog-stick, directional/ABXY, capture/home, plus/minus, rail-button, and shoulder-button layouts.",
+      "The console reads as a layered black display unit with bezel, glass screen, side rails, rear kickstand, vents, USB-C opening, speakers, and back branding.",
+      "Assembly animation follows the side rails without floating gaps and exposes stable runtime pivots, sockets, and collider metadata.",
+      "Colored plastic, black control plastic, screen glass, and rail metal remain materially distinct under neutral and grazing light at 60 FPS."
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 4,
+      "mesoComponents": 12,
+      "microFeatureGroups": 8,
+      "materialLayers": 5,
+      "repetitionSystems": 3,
+      "reviewViewpoints": 5
+    },
+    "featureGroups": [
+      {
+        "id": "three-part-silhouette",
+        "name": "Assembled and exploded three-part silhouette",
+        "required": true,
+        "qualityCriteria": ["Main display and two controllers keep reference width/height/depth ratios in both states.", "Exploded spacing exposes three independent parts without changing their scale."],
+        "evidenceRefs": ["assembled-front", "exploded-front"],
+        "failureModes": ["generic tablet with handles", "controllers too wide or too short", "exploded parts overlap or float on the wrong axis"]
+      },
+      {
+        "id": "joycon-control-systems",
+        "name": "Asymmetric Joy-Con control systems",
+        "required": true,
+        "qualityCriteria": ["Cyan controller has upper stick, four directional buttons, minus and capture controls.", "Red controller has ABXY cluster, lower stick, plus and home controls.", "Rail-side SL/SR and shoulder forms are visible when orbiting."],
+        "evidenceRefs": ["cyan-front", "cyan-back-rail", "red-front", "red-back-rail"],
+        "failureModes": ["mirrored identical controllers", "missing button clusters", "buttons float above shell without recesses"]
+      },
+      {
+        "id": "rail-attachment",
+        "name": "Controller rail attachment and sliding sockets",
+        "required": true,
+        "qualityCriteria": ["Each controller rail aligns with its console-side socket in assembled state.", "Controller pivots translate along local X only during explode/assemble.", "Visible contact gap remains below 0.08 scene units."],
+        "evidenceRefs": ["exploded-front", "cyan-back-rail", "red-back-rail"],
+        "failureModes": ["visible floating joint", "rail intersects screen bezel", "assembly trajectory is diagonal or rotationally unstable"]
+      },
+      {
+        "id": "console-layering",
+        "name": "Console bezel, screen, back shell and kickstand layering",
+        "required": true,
+        "qualityCriteria": ["Display glass sits above the bezel with a recessed active screen.", "Back panel carries kickstand, vent rows, center mark and lower edge ports."],
+        "evidenceRefs": ["console-front", "console-back"],
+        "failureModes": ["flat black slab", "screen has no bezel depth", "kickstand or vents missing"]
+      },
+      {
+        "id": "material-response",
+        "name": "Plastic, glass and rail material separation",
+        "required": true,
+        "qualityCriteria": ["Neon red/cyan shells show matte micro-roughness and soft bevel highlights.", "Screen glass is darker and glossier than the bezel.", "Rail metal is subtly conductive and sharper than surrounding plastic."],
+        "evidenceRefs": ["assembled-front", "cyan-front", "red-front", "console-front"],
+        "failureModes": ["uniform flat material", "colored shells look emissive", "screen reads as gray plastic"]
+      }
+    ],
+    "visualDeltaChecks": [
+      "239:102 assembled silhouette and controller-to-console width ratio",
+      "three-part explode spacing and rail alignment",
+      "left/right asymmetric control placement",
+      "screen-to-bezel area ratio and layered depth",
+      "rear kickstand/vent/branding placement",
+      "red/cyan/black/glass value and roughness separation"
+    ],
+    "antiShallowSpecRules": [
+      "Do not proceed with fewer than three independently transformable macro components.",
+      "Do not merge buttons, sticks, rails, screen glass, or kickstand into a single decorative mesh.",
+      "Do not pass structural review unless both rail attachments define sockets, endpoints, overlap, gap tolerance, and slide constraints.",
+      "Do not use identical mirrored control layouts for left and right controllers.",
+      "Do not pass material review with one black material shared by screen, bezel, rail, and buttons.",
+      "Do not pass interaction review unless assemble/explode is animated and runtime metadata exposes the three primary nodes."
+    ]
+  },
+  "authoringInstruction": "Assessment completed from eleven supplied views; use it as the locked quality contract for the procedural implementation."
+}

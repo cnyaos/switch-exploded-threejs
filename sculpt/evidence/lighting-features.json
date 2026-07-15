@@ -1,0 +1,14 @@
+[
+  {
+    "id": "material-response",
+    "score": 0.85,
+    "visible": true,
+    "notes": "中性、掠光和照片匹配三套截图中，彩色塑料保持分色，橡胶为哑光，金属轨道出现窄高光，屏幕玻璃保持深黑并反射环境。"
+  },
+  {
+    "id": "rear-detail-system",
+    "score": 0.78,
+    "visible": true,
+    "notes": "后壳细节在中性光下可读，接触阴影没有掩盖支架、散热孔、螺钉和品牌层。"
+  }
+]

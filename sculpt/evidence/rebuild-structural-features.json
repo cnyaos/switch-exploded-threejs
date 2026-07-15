@@ -1,0 +1,14 @@
+[
+  {
+    "id": "rail-attachment",
+    "score": 0.87,
+    "visible": true,
+    "notes": "无 UI 分解视图中，主机双侧金属滑轨、控制器内侧黑色轨道、端部限位与 SL/SR 均清晰可见，装配接触线连续。"
+  },
+  {
+    "id": "joycon-control-systems",
+    "score": 0.86,
+    "visible": true,
+    "notes": "左摇杆/方向键与右 ABXY/摇杆的不对称布局、实体加减键、Home 与 Capture 已按多视角参考区分。"
+  }
+]

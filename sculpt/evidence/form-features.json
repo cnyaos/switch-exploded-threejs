@@ -1,0 +1,20 @@
+[
+  {
+    "id": "rail-attachment",
+    "score": 0.88,
+    "visible": true,
+    "notes": "控制器和主机两侧导轨的厚度、端部限位、金属条与接触缝已细化，分解状态无悬浮接头。"
+  },
+  {
+    "id": "joycon-control-systems",
+    "score": 0.87,
+    "visible": true,
+    "notes": "D 形壳体、摇杆帽/颈/底座、四键菱形布局、实体加减键、肩键与后触发器形成独立层级。"
+  },
+  {
+    "id": "console-layering",
+    "score": 0.85,
+    "visible": true,
+    "notes": "前视图可分辨后壳、前边框与内嵌屏幕玻璃；后视图可分辨窄支架、壳体缝和双组散热孔。"
+  }
+]

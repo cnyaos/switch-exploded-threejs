@@ -1,0 +1,85 @@
+{
+  "ok": true,
+  "verdict": "pass",
+  "confidence": 0.93,
+  "estimatedFidelity": 0.93,
+  "targetThreshold": 0.7,
+  "materialId": "bezel-plastic",
+  "sourceImage": "references/微信图片_20260715061045_45_380.jpg",
+  "outDir": "./public/generated/pbr/bezel-plastic",
+  "palette": [
+    "#0B1215",
+    "#283033",
+    "#727E91",
+    "#4C525C",
+    "#9FB7D3"
+  ],
+  "maps": {
+    "albedo": {
+      "path": "./public/generated/pbr/bezel-plastic/bezel-plastic_albedo.png",
+      "url": "./generated/pbr/bezel-plastic/bezel-plastic_albedo.png",
+      "channel": "albedo",
+      "source": "reference-pixel-extraction"
+    },
+    "roughness": {
+      "path": "./public/generated/pbr/bezel-plastic/bezel-plastic_roughness.png",
+      "url": "./generated/pbr/bezel-plastic/bezel-plastic_roughness.png",
+      "channel": "roughness",
+      "source": "reference-pixel-extraction"
+    },
+    "height": {
+      "path": "./public/generated/pbr/bezel-plastic/bezel-plastic_height.png",
+      "url": "./generated/pbr/bezel-plastic/bezel-plastic_height.png",
+      "channel": "height",
+      "source": "reference-pixel-extraction"
+    },
+    "normal": {
+      "path": "./public/generated/pbr/bezel-plastic/bezel-plastic_normal.png",
+      "url": "./generated/pbr/bezel-plastic/bezel-plastic_normal.png",
+      "channel": "normal",
+      "source": "reference-pixel-extraction"
+    },
+    "ao": {
+      "path": "./public/generated/pbr/bezel-plastic/bezel-plastic_ao.png",
+      "url": "./generated/pbr/bezel-plastic/bezel-plastic_ao.png",
+      "channel": "ao",
+      "source": "reference-pixel-extraction"
+    }
+  },
+  "diagnostics": {
+    "sourceWidth": 4032,
+    "sourceHeight": 3024,
+    "mapSize": 1024,
+    "cropBBoxPixels": {
+      "x": 0,
+      "y": 0,
+      "width": 4032,
+      "height": 3024
+    },
+    "mask": {
+      "backgroundColor": "#5E5961",
+      "backgroundNoise": 148.503,
+      "transparentPixelFraction": 0.0,
+      "foregroundCoverage": 0.663
+    },
+    "mapStats": {
+      "valueRange": 0.6981,
+      "heightP90Gradient": 0.04297,
+      "roughnessBase": 0.701,
+      "roughnessVariation": 0.081,
+      "normalStrength": 0.207,
+      "blurRadius": 21
+    },
+    "palette": [
+      "#0B1215",
+      "#283033",
+      "#727E91",
+      "#4C525C",
+      "#9FB7D3"
+    ]
+  },
+  "warnings": [
+    "source image was converted to PNG with macOS sips before pixel extraction"
+  ],
+  "limitation": "single-image PBR extraction is an estimate; 70%+ extraction confidence still needs render screenshot review"
+}
